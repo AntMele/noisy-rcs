@@ -9,6 +9,12 @@ How much of a noisy random quantum circuit do you need to simulate? The paper sh
 
 **Partial Lean 4 formalization.** This repository contains machine-checked proofs of individual results and conditional reductions for all five main theorems. Important circuit-level arguments remain open in Lean. In particular, a successful build does not certify the full manuscript.
 
+## Help with the Lean formalization
+
+If you have an AI coding agent, feel free to point it at this repository and ask it to prove one of the missing lemmas. Even a single lemma would be very helpful!
+
+[Issue #1](https://github.com/AntMele/noisy-rcs/issues/1) has a prompt you can copy and a few suggested tasks. Leave a comment there to coordinate, then fork the repository and work on a branch. Please review your agent’s changes, run `bash scripts/verify.sh` and open a pull request against `main`. If you spot a gap in the paper or a mismatch with the Lean statement, please open an issue.
+
 ## Where to start
 
 - [Quantum Pinsker inequality](NoisyRCS/Pinsker.lean) proves $2d_{\rm tr}(\rho,\sigma)^2\leq D(\rho\Vert\sigma)$ from a spectral expansion, including singular states with nested supports.
